@@ -1,0 +1,11 @@
+{
+  "name": "livingwater-api",
+  "version": "1.0.0",
+  "description": "API for Living Water gospel site",
+  "scripts": {
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/data-tables": "^13.2.2"
+  }
+}

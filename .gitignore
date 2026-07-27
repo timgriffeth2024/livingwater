@@ -1,0 +1,12 @@
+# Local Azure Function settings (contains secrets — never commit this)
+api/local.settings.json
+
+# Node dependencies
+api/node_modules/
+
+# SWA CLI cache
+.swa/
+
+# OS files
+.DS_Store
+Thumbs.db
